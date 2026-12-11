@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 670" role="img" aria-label="Stylized 3D-inspired driving game scene with trucks, road and mountains">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6ed7fa"/><stop offset=".62" stop-color="#d0f7fa"/><stop offset="1" stop-color="#ecfff7"/></linearGradient>
+ <linearGradient id="hills" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#51bf87"/><stop offset="1" stop-color="#147c77"/></linearGradient>
+ <linearGradient id="road" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#74829a"/><stop offset="1" stop-color="#293951"/></linearGradient>
+ <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd46d"/><stop offset=".42" stop-color="#ff961e"/><stop offset="1" stop-color="#ec5d15"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#92f5ff"/><stop offset=".6" stop-color="#188cce"/><stop offset="1" stop-color="#0c4a93"/></linearGradient>
+ <linearGradient id="wind" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c9f7ff"/><stop offset="1" stop-color="#5e9bc4"/></linearGradient>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="1050" height="670" rx="35" fill="url(#sky)"/>
+<circle cx="835" cy="110" r="73" fill="#ffe5a0" opacity=".85"/>
+<path d="M0 365Q120 235 230 316L340 231L484 369L645 235L805 343L918 278L1050 340V550H0Z" fill="#a8e4d3"/>
+<path d="M0 398L145 312L294 382L449 300L610 394L748 315L922 389L1050 335V570H0Z" fill="url(#hills)" opacity=".85"/>
+<path d="M0 480Q265 397 523 439T1050 426V670H0Z" fill="#7ac579"/>
+<path d="M115 670L468 390H632L1000 670Z" fill="url(#road)"/>
+<path d="M525 401L480 670" stroke="#fff4cf" stroke-width="6" stroke-dasharray="28 23" opacity=".9"/>
+<path d="M597 401L679 670" stroke="#fff4cf" stroke-width="6" stroke-dasharray="28 23" opacity=".9"/>
+<path d="M115 670L468 390" stroke="#d1faf3" stroke-width="9"/>
+<path d="M632 390L1000 670" stroke="#d1faf3" stroke-width="9"/>
+<g opacity=".9"><path d="M70 460l32-93 30 93zM108 456l35-114 35 114zM868 450l35-110 35 110zM931 462l35-126 35 126z" fill="#32866f"/><path d="M82 460h13v37H82zm64 0h12v32h-12zm766-9h13v34h-13zm65 11h11v31h-11z" fill="#54735a"/></g>
+<!-- blue truck in middle background -->
+<ellipse cx="645" cy="478" rx="185" ry="34" fill="#203645" opacity=".22" filter="url(#shadow)"/>
+<g transform="translate(440 286)"><path d="M118 21h212l41 65v100l-28 21H96V84z" fill="url(#blue)" stroke="#116da3" stroke-width="6"/><path d="M145 38h143l28 55H136z" fill="url(#wind)" stroke="#e4ffff" stroke-width="5"/><path d="M117 105h239v92H117z" fill="#159bd0"/><path d="M89 110h28v80l-28 16-28-18v-44z" fill="#0b64a2"/><path d="M81 192h260v22H81z" fill="#253e51"/><circle cx="126" cy="218" r="31" fill="#1d2d42" stroke="#3c5366" stroke-width="10"/><circle cx="298" cy="218" r="31" fill="#1d2d42" stroke="#3c5366" stroke-width="10"/><circle cx="126" cy="218" r="11" fill="#dbeaf3"/><circle cx="298" cy="218" r="11" fill="#dbeaf3"/><path d="M97 160h40l-9 21H95zM315 160h32l6 21h-36z" fill="#fff9c7"/></g>
+<!-- foreground orange sports offroad car -->
+<ellipse cx="494" cy="589" rx="293" ry="55" fill="#203645" opacity=".20" filter="url(#shadow)"/>
+<g transform="translate(171 380)"><path d="M68 158L138 57Q175 18 266 20h96q95 13 138 89l77 17q45 7 58 51v49l-45 22H38L8 222v-35q3-19 60-29z" fill="url(#orange)" stroke="#d15c12" stroke-width="8"/><path d="M163 61Q201 33 263 34h93q57 11 88 70H114z" fill="#1c455f" stroke="#f8dc99" stroke-width="5"/><path d="M280 39v66" stroke="#f5ca8e" stroke-width="7"/><path d="M80 148l44-33h351l59 20 16 17z" fill="#f28a20"/><path d="M26 185h589v36l-36 21H49L20 220z" fill="#ed7519"/><path d="M39 185h81l-17 27H36zM509 184h83l9 27h-72z" fill="#fef4c7"/><rect x="228" y="186" width="170" height="33" rx="7" fill="#334251"/><circle cx="145" cy="227" r="55" fill="#1c2635" stroke="#3c4753" stroke-width="14"/><circle cx="502" cy="227" r="55" fill="#1c2635" stroke="#3c4753" stroke-width="14"/><circle cx="145" cy="227" r="21" fill="#b9d4da"/><circle cx="502" cy="227" r="21" fill="#b9d4da"/><path d="M252 116l20 0M297 116l20 0M342 116l20 0" stroke="#ffe69b" stroke-width="7" stroke-linecap="round"/></g>
+<g fill="#fff" opacity=".72"><circle cx="92" cy="97" r="8"/><circle cx="119" cy="100" r="5"/><circle cx="985" cy="104" r="6"/></g>
+</svg>
